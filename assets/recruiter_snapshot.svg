@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440">
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1"><stop offset="0%" stop-color="#0b1726"/><stop offset="100%" stop-color="#10253f"/></linearGradient>
+    <linearGradient id="card1" x1="0" x2="1"><stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="card2" x1="0" x2="1"><stop offset="0%" stop-color="#22c55e"/><stop offset="100%" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="card3" x1="0" x2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#fbbf24"/></linearGradient>
+    <linearGradient id="card4" x1="0" x2="1"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="1600" height="440" rx="28" fill="url(#bg2)"/>
+  <text x="60" y="68" fill="#ffffff" font-size="40" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Recruiter Snapshot</text>
+  <text x="60" y="108" fill="#b7d8ff" font-size="22" font-family="Segoe UI, Arial, sans-serif">A fast, visual summary of the signal, stack, and business value in this project.</text>
+  <g>
+    <rect x="60" y="150" width="345" height="220" rx="28" fill="#0b2139" stroke="#29608c"/>
+    <rect x="60" y="150" width="16" height="220" rx="8" fill="url(#card1)"/>
+    <text x="100" y="202" fill="#9fdcff" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">DATA & ETL</text>
+    <text x="100" y="265" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">SQL staging, null audits,</text>
+    <text x="100" y="305" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">production-ready views</text>
+    <text x="100" y="344" fill="#cbd5e1" font-size="20" font-family="Segoe UI, Arial, sans-serif">Shows data engineering discipline before modeling.</text>
+
+    <rect x="440" y="150" width="345" height="220" rx="28" fill="#102a24" stroke="#2a796c"/>
+    <rect x="440" y="150" width="16" height="220" rx="8" fill="url(#card2)"/>
+    <text x="480" y="202" fill="#b8ffdd" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">MODEL</text>
+    <text x="480" y="265" fill="#ffffff" font-size="54" font-family="Segoe UI, Arial, sans-serif" font-weight="800">84%</text>
+    <text x="480" y="306" fill="#ffffff" font-size="32" font-family="Segoe UI, Arial, sans-serif" font-weight="700">accuracy on held-out test data</text>
+    <text x="480" y="344" fill="#d4d4d8" font-size="20" font-family="Segoe UI, Arial, sans-serif">Random Forest with leakage-aware feature selection.</text>
+
+    <rect x="820" y="150" width="345" height="220" rx="28" fill="#35240b" stroke="#9d6e13"/>
+    <rect x="820" y="150" width="16" height="220" rx="8" fill="url(#card3)"/>
+    <text x="860" y="202" fill="#ffe5a3" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">BUSINESS INSIGHT</text>
+    <text x="860" y="265" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Month-to-month customers</text>
+    <text x="860" y="305" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">show 3x+ higher churn risk</text>
+    <text x="860" y="344" fill="#f1f5f9" font-size="20" font-family="Segoe UI, Arial, sans-serif">Immediate retention targeting opportunity.</text>
+
+    <rect x="1200" y="150" width="345" height="220" rx="28" fill="#271342" stroke="#6658b3"/>
+    <rect x="1200" y="150" width="16" height="220" rx="8" fill="url(#card4)"/>
+    <text x="1240" y="202" fill="#e2d5ff" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">DELIVERY</text>
+    <text x="1240" y="265" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Built for decision-makers,</text>
+    <text x="1240" y="305" fill="#ffffff" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">not just notebook viewers</text>
+    <text x="1240" y="344" fill="#e2e8f0" font-size="20" font-family="Segoe UI, Arial, sans-serif">Power BI dashboard translates model output into action.</text>
+  </g>
+</svg>

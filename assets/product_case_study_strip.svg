@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Product Case Study System Strip</title>
+  <desc id="desc">Animated product case study strip showing problem, system, decision, and impact.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#11243a"/></linearGradient>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.3"/></filter>
+  </defs>
+  <rect width="1600" height="420" rx="30" fill="url(#bg)"/>
+  <circle cx="1450" cy="40" r="220" fill="#38bdf8" opacity="0.08">
+    <animate attributeName="r" values="200;240;200" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="380" r="180" fill="#22c55e" opacity="0.08">
+    <animate attributeName="r" values="160;205;160" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="60" y="76" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800">FAANG-style Product Case Study Framing</text>
+  <text x="62" y="118" fill="#b7d8ff" font-family="Segoe UI, Arial, sans-serif" font-size="23">A churn model packaged like a decision product: clear user, measurable signal, operational workflow.</text>
+  <g filter="url(#soft)">
+    <rect x="70" y="175" width="325" height="150" rx="26" fill="#0d2238" stroke="#2e5a82"/>
+    <text x="105" y="222" fill="#8fdcff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">USER PROBLEM</text>
+    <text x="105" y="265" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">Retention teams need</text>
+    <text x="105" y="300" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">prioritized outreach.</text>
+    <rect x="425" y="175" width="325" height="150" rx="26" fill="#0d2a24" stroke="#2d7a68"/>
+    <text x="460" y="222" fill="#b8ffdd" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">SYSTEM DESIGN</text>
+    <text x="460" y="265" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">SQL → Python →</text>
+    <text x="460" y="300" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">Power BI pipeline.</text>
+    <rect x="780" y="175" width="325" height="150" rx="26" fill="#31220b" stroke="#9d6e13"/>
+    <text x="815" y="222" fill="#ffe5a3" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">DECISION LAYER</text>
+    <text x="815" y="265" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">Dashboard turns</text>
+    <text x="815" y="300" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">scores into actions.</text>
+    <rect x="1135" y="175" width="395" height="150" rx="26" fill="#25163f" stroke="#6658b3"/>
+    <text x="1170" y="222" fill="#e2d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">IMPACT</text>
+    <text x="1170" y="265" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">84% model accuracy</text>
+    <text x="1170" y="300" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">with actionable risk segments.</text>
+  </g>
+  <rect x="70" y="354" width="1460" height="8" rx="4" fill="#203a56"/>
+  <rect x="70" y="354" width="250" height="8" rx="4" fill="url(#g)">
+    <animate attributeName="x" values="70;1280;70" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
